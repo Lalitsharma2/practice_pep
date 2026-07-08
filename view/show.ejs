@@ -1,0 +1,62 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Comment</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Single Comment</h1>
+
+        <div class="card">
+
+            <div class="comment-user">
+                @<%= comment.user %>
+            </div>
+
+            <div class="comment-text">
+                <%= comment.text %>
+            </div>
+
+            <p class="likes">
+                 <%= comment.likes || 0 %> Likes
+            </p>
+
+            <div class="comment-actions">
+
+                <form action="/comments/<%= comment._id %>/like" method="POST">
+                    <button type="submit" class="btn btn-primary">
+                         Like
+                    </button>
+                </form>
+
+                <form action="/comments/<%= comment._id %>/unlike" method="POST">
+                    <button type="submit" class="btn btn-danger">
+                         Unlike
+                    </button>
+                </form>
+
+                <a href="/comments/<%= comment._id %>/edit" class="btn">
+                    Edit
+                </a>
+
+                <a href="/comments" class="btn">
+                    Back
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+

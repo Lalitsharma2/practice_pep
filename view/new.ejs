@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Comment</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Add New Comment</h1>
+
+        <div class="card">
+            <form action="/comments/new" method="POST">
+                <div class="form-group">
+                    <label>User:</label>
+                    <input type="text" name="user" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Comment:</label>
+                    <textarea name="text" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Add Comment</button>
+            </form>
+        </div>
+
+        <div class="actions">
+            <a href="/">Dashboard</a>
+            <a href="/comments">All Comments</a>
+        </div>
+    </div>
+</body>
+</html>
